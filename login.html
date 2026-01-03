@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+
+<style>
+:root {
+    --cyprus: #004643;
+    --sand: #F0EDE5;
+    --white: #ffffff;
+}
+
+body {
+    background-color: var(--sand);
+    font-family: 'Quicksand', sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: var(--cyprus);
+}
+
+.container {
+    background-color: var(--white);
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0, 70, 67, 0.1);
+    width: 100%;
+    max-width: 360px;
+    text-align: center;
+}
+
+.container h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.container input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    border: 1.5px solid transparent;
+    font-size: 1rem;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.container input:focus {
+    border-color: var(--cyprus);
+}
+
+.container button {
+    width: 100%;
+    padding: 16px;
+    border-radius: 50px;
+    border: none;
+    background-color: var(--cyprus);
+    color: var(--sand);
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.container button:hover {
+    opacity: 0.9;
+    transform: scale(0.98);
+}
+
+.container .link {
+    margin-top: 15px;
+    font-size: 0.9rem;
+}
+
+.container .link a {
+    color: var(--cyprus);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.container .link a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Login</h2>
+  <form>
+    <input type="email" id="loginEmail" placeholder="Email" required>
+    <input type="password" id="loginPassword" placeholder="Password" required>
+    <button type="button" id="loginbtn">Login</button>
+    <p class="link">Don't have an account? <a href="signup.html">Sign Up</a></p>
+  </form>
+</div>
+
+<script type="module" src="login.js"></script>
+<script type="module" src="config.js"></script>
+</body>
+</html>

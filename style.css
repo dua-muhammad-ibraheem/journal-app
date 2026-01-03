@@ -1,0 +1,139 @@
+/* 1. Variables & Global Styles */
+:root {
+    --cyprus: #004643;
+    --sand: #F0EDE5;
+    --white: #ffffff;
+    --text-muted: rgba(0, 70, 67, 0.6);
+}
+
+body {
+    background-color: var(--sand) !important;
+    font-family: 'Quicksand', sans-serif !important;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: var(--cyprus);
+}
+
+/* 2. Main Container (The Card) */
+.journal-card {
+    background-color: var(--white) !important;
+    padding: 40px !important;
+    border-radius: 30px !important;
+    box-shadow: 0 15px 35px rgba(0, 70, 67, 0.08) !important;
+    width: 90% !important;
+    max-width: 480px !important;
+    text-align: center;
+    box-sizing: border-box;
+    margin: 20px auto !important;
+    transition: transform 0.3s ease;
+}
+
+h2 {
+    font-size: 1.6rem !important;
+    font-weight: 700 !important;
+    margin-bottom: 25px !important;
+    color: var(--cyprus) !important;
+}
+
+/* 3. Inputs & Textarea */
+textarea {
+    width: 100% !important;
+    padding: 15px !important;
+    margin-bottom: 15px !important;
+    border-radius: 18px !important;
+    border: 2px solid transparent !important;
+    background-color: var(--sand) !important;
+    font-size: 1rem !important;
+    font-family: inherit !important;
+    outline: none !important;
+    box-sizing: border-box;
+    color: var(--cyprus) !important;
+    transition: all 0.3s ease;
+    height: 140px !important;
+    resize: none !important;
+}
+
+textarea:focus {
+    border-color: var(--cyprus) !important;
+    background-color: var(--white) !important;
+    box-shadow: 0 5px 15px rgba(0, 70, 67, 0.05) !important;
+}
+
+/* 4. Mood Buttons (Pill Shape) */
+.mood-box {
+    display: flex !important;
+    justify-content: center !important;
+    gap: 10px !important;
+    margin-bottom: 25px !important;
+    flex-wrap: wrap !important;
+}
+
+.mood-btn {
+    background-color: var(--sand) !important;
+    border: 2px solid transparent !important;
+    padding: 10px 20px !important;
+    border-radius: 50px !important;
+    color: var(--cyprus) !important;
+    font-weight: 700 !important;
+    cursor: pointer !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.mood-btn:hover {
+    transform: translateY(-3px) !important;
+    background-color: #e0dbce !important;
+}
+
+.mood-btn.active {
+    background-color: var(--cyprus) !important;
+    color: var(--sand) !important;
+}
+
+/* 5. Main Action Buttons (Save/History/Logout) */
+.main-btn {
+    width: 100% !important;
+    padding: 16px !important;
+    border-radius: 50px !important;
+    border: none !important;
+    background-color: var(--cyprus) !important;
+    color: var(--sand) !important;
+    font-weight: 700 !important;
+    font-size: 1.1rem !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+    margin-top: 10px !important;
+    display: block !important;
+}
+
+.main-btn:hover {
+    opacity: 0.95 !important;
+    transform: translateY(-2px) !important;
+}
+
+/* 6. Entries (Modal ke andar wali entries) */
+.entry-item {
+    background-color: var(--white) !important;
+    padding: 15px !important;
+    border-radius: 18px !important;
+    margin-bottom: 12px !important;
+    border-left: 4px solid var(--cyprus) !important;
+    text-align: left !important;
+}
+
+.entry-header {
+    display: flex !important;
+    justify-content: space-between !important;
+    font-size: 0.8rem !important;
+    font-weight: 700 !important;
+    color: var(--text-muted) !important;
+    margin-bottom: 5px !important;
+}
+
+/* Modal specific tweaks */
+.modal-content {
+    border-radius: 25px !important;
+    overflow: hidden !important;
+}
